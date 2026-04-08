@@ -44,13 +44,6 @@ This design improves robustness while avoiding over-reliance on unstable short-b
 2. Open `FYP-SYY-06.xcodeproj` in Xcode.
 3. Build and run the app from Xcode.
 
-## Notes for Final Report
-
-For your final report, you can include:
-- the **GitHub repository URL**
-- a short description of the project purpose
-- screenshots of the repository page if required by your professor
-
 ## Author
 
 Kyle Kan
