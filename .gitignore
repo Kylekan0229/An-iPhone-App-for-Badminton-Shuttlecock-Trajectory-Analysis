@@ -11,6 +11,13 @@ DerivedData/
 xcuserdata/
 *.xcuserstate
 *.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+*.hmap
+
+# App packaging / archives
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcarchive
 
 # Swift Package Manager
 .build/
@@ -19,11 +26,9 @@ xcuserdata/
 # CocoaPods
 Pods/
 Podfile.lock
+
 # Carthage
 Carthage/Build/
-
-# Archives
-*.xcarchive
 
 # Fastlane
 fastlane/report.xml
@@ -31,15 +36,10 @@ fastlane/Preview.html
 fastlane/screenshots
 fastlane/test_output
 
-# Bundle artifacts
-*.ipa
-*.dSYM.zip
-*.dSYM
-
-# User-specific
+# User / patch files
 *.orig
 *.rej
 
-# Editor
+# Editors
 .vscode/
 .idea/
