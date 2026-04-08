@@ -44,43 +44,6 @@ This design improves robustness while avoiding over-reliance on unstable short-b
 2. Open `FYP-SYY-06.xcodeproj` in Xcode.
 3. Build and run the app from Xcode.
 
-## GitHub Repository
-
-After uploading this project to GitHub, place your repository link here:
-
-**Repository URL:** `https://github.com/<your-username>/FYP-SYY-06`
-
-You can later replace it with your real link, for example:
-
-`https://github.com/kylekan229/FYP-SYY-06`
-
-## Suggested Steps to Upload to GitHub
-
-```bash
-# go into the extracted project folder
-cd "/path/to/FYP-SYY-06"
-
-# initialize git
-git init
-
-# set your git identity if needed
-git config --global user.name "Your Name"
-git config --global user.email "your-email@example.com"
-
-# add files and commit
-git add .
-git commit -m "Initial commit"
-
-# rename branch to main
-git branch -M main
-
-# connect your GitHub repo
-git remote add origin https://github.com/<your-username>/FYP-SYY-06.git
-
-# upload to GitHub
-git push -u origin main
-```
-
 ## Notes for Final Report
 
 For your final report, you can include:
